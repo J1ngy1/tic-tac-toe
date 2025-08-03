@@ -1,0 +1,54 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  text-align: center;
+  margin-top: 0;
+}
+.status {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.board {
+  display: inline-block;
+}
+
+.board-row {
+  display: flex;
+}
+
+.cell {
+  width: 80px;
+  height: 80px;
+  font-size: 2rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 4px;
+  background-color: #f1f0f0;
+  border: 2px solid #363636;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cell:hover {
+  background-color: #dddcdc;
+}
+
+.reset-button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  background-color: #333333;
+  color: white;
+  border: none;
+  border-radius: 6px;
+}
+
+.reset-button:hover {
+  background-color: #585858;
+}
